@@ -1,9 +1,5 @@
 # Security Policy
 
-## About this repository
-
-Desktop application that increases image resolution with locally run upscaling models.
-
 ## Supported Versions
 
 Only the latest code on the default branch receives security fixes. Older versions, forks and archived copies are provided as-is.
